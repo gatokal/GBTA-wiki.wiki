@@ -4,7 +4,7 @@ Excavation is a skill in NekoMMO that is based on gathering blocks typically bro
 # Leveling Up
 Excavation levels up through digging specific blocks with a shovel. You do not gain xp if you use anything other than a shovel. The max level is 1000. The amount of experience gained is configurable in `config/experiencebases.yml`.
 
-## Default Experience Values
+## Experience Values
 | Block              | Experience Gained |
 | ------------------ | ----------------- |
 | clay               | 40                |
