@@ -17,7 +17,7 @@ Excavation levels up through digging specific blocks with a shovel. You do not g
 | mud                | 80                |
 | scorched dirt      | 40                |
 | scorched grass     | 40                |
-| rich scorched dirt | 60                |
+| rich scorched dirt | 100               |
 | brimsand           | 40                |
 | sulfur block       | 40                |
 
